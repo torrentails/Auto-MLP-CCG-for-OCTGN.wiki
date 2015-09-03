@@ -2,7 +2,7 @@
 
 ## Getting involved
 
-* Getting started (TBA)
+* Getting started (Coming Soon)
 * Framework (TBA)
   * [actions.py](https://github.com/torrentails/Auto-MLP-CCG-for-OCTGN/wiki/Framework:Actions)
   * [cardPropertyManagement.py](https://github.com/torrentails/Auto-MLP-CCG-for-OCTGN/wiki/Framework:cardPropertyManagement)
